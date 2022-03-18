@@ -1,5 +1,4 @@
 # Design Patterns
-```toc style: number min_depth: 1 max_depth: 6 ```
 
 ## Creational Design Patterns
 
@@ -15,6 +14,7 @@ Provide an interface for creating families of related or dependent objects witho
 
 **Example:**
 
+```ts
     abstract class Animal {}
 
 	abstract class Bird extends Animal {}
@@ -24,6 +24,7 @@ Provide an interface for creating families of related or dependent objects witho
 	class Hawk extends Bird {}
 
 	class Alligator extends Reptile {}
+```
 
 ###  Builder
 
@@ -39,6 +40,7 @@ A `Builder` abstract class or interface and one `ConcreteBuilder` for each varia
 
 **Example:**
 
+```ts
     var Task = (name, description, finished, dueDate) => {
     
         this.name = name
@@ -79,6 +81,7 @@ A `Builder` abstract class or interface and one `ConcreteBuilder` for each varia
     
     let task = new TaskBuilder().setName('Task A').setDescription('finish book')
         .setDueDate(new Date(2019, 5, 12))
+```
 
 ###  Factory Method
 
